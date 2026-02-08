@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Reddy Anna</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+body{
+margin:0;
+font-family:Arial;
+background:linear-gradient(135deg,#0b0f1a,#0f172a,#020617);
+color:white;
+text-align:center;
+overflow-x:hidden;
+}
+
+/* Header animation */
+.header{
+background:linear-gradient(270deg,#ffcc00,#ff9900,#ffcc00);
+background-size:400% 400%;
+animation:gradientMove 6s ease infinite;
+color:black;
+padding:30px;
+border-radius:0 0 20px 20px;
+font-weight:bold;
+box-shadow:0 5px 15px rgba(255,200,0,0.5);
+}
+
+@keyframes gradientMove{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+/* WhatsApp button animation */
+.whatsapp-btn{
+background:#25D366;
+color:white;
+padding:15px 30px;
+display:inline-block;
+margin-top:25px;
+border-radius:30px;
+text-decoration:none;
+font-weight:bold;
+font-size:18px;
+box-shadow:0 0 10px #25D366;
+animation:pulse 2s infinite;
+transition:0.3s;
+}
+
+.whatsapp-btn:hover{
+transform:scale(1.1);
+box-shadow:0 0 25px #25D366;
+}
+
+/* Pulse animation */
+@keyframes pulse{
+0%{box-shadow:0 0 10px #25D366;}
+50%{box-shadow:0 0 25px #25D366;}
+100%{box-shadow:0 0 10px #25D366;}
+}
+
+/* Info boxes animation */
+.box{
+background:rgba(255,255,255,0.08);
+margin:15px auto;
+padding:15px;
+border-radius:12px;
+width:80%;
+max-width:320px;
+transition:0.3s;
+animation:fadeIn 1s ease forwards;
+}
+
+.box:hover{
+transform:translateY(-5px) scale(1.03);
+background:rgba(255,255,255,0.15);
+box-shadow:0 0 15px rgba(255,255,255,0.2);
+}
+
+/* Fade animation */
+@keyframes fadeIn{
+from{
+opacity:0;
+transform:translateY(20px);
+}
+to{
+opacity:1;
+transform:translateY(0);
+}
+}
+
+/* Footer animation */
+.footer{
+margin-top:20px;
+opacity:0.7;
+font-size:14px;
+animation:fadeIn 2s ease forwards;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="header">
+<h1>REDDY ANNA</h1>
+<p>Most Trusted Sports Platform</p>
+</div>
+
+<a href="https://wa.me/918269431675" class="whatsapp-btn">
+Join Now on WhatsApp
+</a>
+
+<div class="box">
+<h3>👥 50K+ Users</h3>
+</div>
+
+<div class="box">
+<h3>🕐 24/7 Support</h3>
+</div>
+
+<div class="box">
+<h3>🔒 100% Secure</h3>
+</div>
+
+<div class="footer">
+© 2026 Reddy Anna. All Rights Reserved.
+</div>
+
+</body>
+</html>
